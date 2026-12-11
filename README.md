@@ -568,7 +568,7 @@ Legend: ✅ reachable - ⚠️ blocked to automated checks or erroring (verify m
 | NewTool.site | [newtool.site](https://newtool.site) | [Submit](https://newtool.site) | – | Freemium | ✅ |
 | Nick Launches | [nicklaunches.com](https://nicklaunches.com/) | – | – | – | ✅ |
 | OpenHunts | [openhunts.com](https://openhunts.com/) | [Submit](https://openhunts.com/) | – | Freemium | ✅ |
-| PeerPush | [peerpush.net](https://peerpush.net) | [Submit](https://peerpush.net) | – | Freemium | ✅ |
+| PeerPush | [peerpush.com](https://peerpush.com) | [Submit](https://peerpush.com/submit) | – | Freemium | ✅ |
 | Product Watch | [productwatch.io](https://productwatch.io/) | – | – | – | ✅ |
 | ProductFame | [productfame.com](https://productfame.com/) | [Submit](https://productfame.com/) | – | Freemium | ✅ |
 | Shiny Launch | [shinylaunch.com](https://shinylaunch.com) | [Submit](https://shinylaunch.com) | – | Free | ✅ |
