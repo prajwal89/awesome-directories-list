@@ -630,6 +630,8 @@ Legend: ✅ reachable - ⚠️ blocked to automated checks or erroring (verify m
 | Stratup.ai | [stratup.ai](https://stratup.ai/) | – | – | – | ✅ |
 | Top AI Tools Hub | [topaitoolshub.com](https://www.topaitoolshub.com/) | – | – | – | ❌ dead |
 | Top Tools | [toptools.ai](https://www.toptools.ai/) | – | – | – | ✅ |
+| DleCentral | [dlecentral.com](https://dlecentral.com/) | [Submit](https://dlecentral.com/submit) | – | Free | ✅ |
+
 
 ## Methodology
 
