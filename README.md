@@ -336,6 +336,7 @@ Legend: ✅ reachable - ⚠️ blocked to automated checks or erroring (verify m
 | Wired Business | [wired.business](https://wired.business) | – | – | Free | ✅ |
 | Xnavi AI | [xnavi.ai](https://xnavi.ai/) | – | – | – | ❌ unreachable |
 | yo.directory | [yo.directory](https://yo.directory/) | [Submit](https://yo.directory/) | – | Freemium | ✅ |
+| Agent Index | [aiagentindex.com](https://aiagentindex.com/) | [Submit](https://aiagentindex.com/get-listed/) | – | Freemium | ✅ |
 
 ## SaaS and Startup Directories
 
@@ -553,6 +554,8 @@ Legend: ✅ reachable - ⚠️ blocked to automated checks or erroring (verify m
 | List Of Freeware | [listoffreeware.com](https://listoffreeware.com/submit-new-freeware/) | [Submit](https://listoffreeware.com/submit-new-freeware/) | – | Free | ✅ |
 | Open Alternative | [openalternative.co](https://openalternative.co) | [Submit](https://openalternative.co) | – | Freemium | ✅ |
 | SaaSFame | [saasfame.com](https://saasfame.com) | [Submit](https://saasfame.com) | – | Freemium | ✅ |
+| itjustclicked | [itjustclicked.com](https://itjustclicked.com/) | [Submit](https://itjustclicked.com/get-listed) | – | Freemium | ✅ |
+| Lister | [lister.ai](https://www.lister.ai/) | [Submit](https://www.lister.ai/companies) | – | Paid | ✅ |
 
 ## Launch Platforms and Communities
 
