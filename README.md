@@ -384,6 +384,7 @@ Legend: ✅ reachable - ⚠️ blocked to automated checks or erroring (verify m
 | G2 Crowd | [g2.com](http://g2.com/products/new) | – | 71 | Free | ⚠️ blocked |
 | Getlatka | [getlatka.com](https://www.getlatka.com) | [Submit](https://getlatka.com/auth/signup) | 71 | Free | ✅ |
 | SaaSHub | [saashub.com](http://saashub.com/submit) | [Submit](https://www.saashub.com/services/submit) | 71 | Free | ✅ |
+| AffiliList | [AffiliList](https://www.affililist.com/submit) | [Submit](https://www.affililist.com/submit) | 30+ | Paid ($39 one-time) | Active |
 | SiteJabber | [sitejabber.com](http://sitejabber.com/) | – | 71 | Free | ✅ |
 | SpringWise | [springwise.com](http://springwise.com/spotted/) | – | 70 | Free | ⚠️ blocked |
 | American Inno | [americaninno.com](http://americaninno.com/post-a-startup/) | – | 68 | Free | ⚠️ blocked |
